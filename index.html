@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Google</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Google Search</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,27 +11,15 @@
         <a href="image.html">Image Search</a>
         <a href="advanced.html">Advanced Search</a>
     </nav>
-    <div class="main-content">
-        <div class="logo"><span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span></div>
+    <main class="home">
+        <h1>Search</h1>
         <form action="https://www.google.com/search">
-            <input type="text" name="q">
+            <input class="search-bar" type="text" name="q" aria-label="Search" autocomplete="off" autofocus required>
             <div class="buttons">
-                <input type="submit" value="Google Search">
-                <input type="submit" name="btnI" value="I'm Feeling Lucky">
+                <input class="btn" type="submit" value="Google Search">
+                <input class="btn" type="submit" name="btnI" value="I'm Feeling Lucky">
             </div>
         </form>
-    </div>
+    </main>
 </body>
 </html>
-
- 
- 
- 
-
- 
-   
- 
- 
-   
- 
- 
